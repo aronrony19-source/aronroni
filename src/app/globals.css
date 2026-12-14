@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+:root,
+:root[data-theme="vintage-blue"] {
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --bg-paper: #ede9df;
+  --bg-paper-elevated: #e5e0d4;
+  --ink-primary: #547b9d;
+  --ink-secondary: #36566e;
+  --grid-line: #7892a5;
+  --ink-dark: #202321;
+  --stripe-ink: #547b9d;
+  --selection-bg: #547b9d;
+  --selection-ink: #ede9df;
+}
+
+:root[data-theme="forest-green"] {
+  --bg-paper: #ecece4;
+  --bg-paper-elevated: #e2e3d8;
+  --ink-primary: #3e6b52;
+  --ink-secondary: #264736;
+  --grid-line: #6d8c7a;
+  --ink-dark: #1b241f;
+  --stripe-ink: #3e6b52;
+  --selection-bg: #3e6b52;
+  --selection-ink: #ecece4;
+}
+
+:root[data-theme="burgundy"] {
+  --bg-paper: #efe9e4;
+  --bg-paper-elevated: #e5ddd7;
+  --ink-primary: #8a3b46;
+  --ink-secondary: #5c222b;
+  --grid-line: #a66e75;
+  --ink-dark: #241a1c;
+  --stripe-ink: #8a3b46;
+  --selection-bg: #8a3b46;
+  --selection-ink: #efe9e4;
+}
+
+:root[data-theme="warm-ochre"] {
+  --bg-paper: #f1ece1;
+  --bg-paper-elevated: #e7dfd0;
+  --ink-primary: #a86b2d;
+  --ink-secondary: #6f4316;
+  --grid-line: #b58d5e;
+  --ink-dark: #262018;
+  --stripe-ink: #a86b2d;
+  --selection-bg: #a86b2d;
+  --selection-ink: #f1ece1;
+}
+
+:root[data-theme="monochrome"] {
+  --bg-paper: #ebeae6;
+  --bg-paper-elevated: #dfded9;
+  --ink-primary: #2d2e2c;
+  --ink-secondary: #151615;
+  --grid-line: #7a7b77;
+  --ink-dark: #141413;
+  --stripe-ink: #2d2e2c;
+  --selection-bg: #2d2e2c;
+  --selection-ink: #ebeae6;
+}
+
+/* Nocturnal / Dark Mode Palettes for all 5 Editorial Themes */
+:root[data-mode="dark"],
+:root[data-theme="vintage-blue"][data-mode="dark"] {
+  --bg-paper: #171a19;
+  --bg-paper-elevated: #202321;
+  --ink-primary: #8ab0d0;
+  --ink-secondary: #d4cfc4;
+  --grid-line: #3c4d59;
+  --ink-dark: #ede9df;
+  --stripe-ink: #6d93b4;
+  --selection-bg: #8ab0d0;
+  --selection-ink: #171a19;
+}
+
+:root[data-theme="forest-green"][data-mode="dark"] {
+  --bg-paper: #151b17;
+  --bg-paper-elevated: #1b241f;
+  --ink-primary: #7db093;
+  --ink-secondary: #d4d8ce;
+  --grid-line: #374d3f;
+  --ink-dark: #ecece4;
+  --stripe-ink: #67977c;
+  --selection-bg: #7db093;
+  --selection-ink: #151b17;
+}
+
+:root[data-theme="burgundy"][data-mode="dark"] {
+  --bg-paper: #1b1416;
+  --bg-paper-elevated: #241a1c;
+  --ink-primary: #c97681;
+  --ink-secondary: #ddd2ce;
+  --grid-line: #54363c;
+  --ink-dark: #efe9e4;
+  --stripe-ink: #ae5e69;
+  --selection-bg: #c97681;
+  --selection-ink: #1b1416;
+}
+
+:root[data-theme="warm-ochre"][data-mode="dark"] {
+  --bg-paper: #1b1712;
+  --bg-paper-elevated: #262018;
+  --ink-primary: #d49956;
+  --ink-secondary: #e2d9cb;
+  --grid-line: #5a4732;
+  --ink-dark: #f1ece1;
+  --stripe-ink: #b88040;
+  --selection-bg: #d49956;
+  --selection-ink: #1b1712;
+}
+
+:root[data-theme="monochrome"][data-mode="dark"] {
+  --bg-paper: #141413;
+  --bg-paper-elevated: #1e1e1c;
+  --ink-primary: #d8d6cf;
+  --ink-secondary: #c4c2ba;
+  --grid-line: #3c3c39;
+  --ink-dark: #f2f0ea;
+  --stripe-ink: #a3a29b;
+  --selection-bg: #d8d6cf;
+  --selection-ink: #141413;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-paper);
+  color: var(--ink-secondary);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-paper);
+  color: var(--ink-secondary);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+  transition: background-color 280ms ease, color 280ms ease, border-color 280ms ease;
+}
+
+::selection {
+  background-color: var(--selection-bg);
+  color: var(--selection-ink);
+}
+
+/* Typography Utilities */
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+.font-sans-editorial {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Diagonal printed pattern inside top-left header cell */
+.editorial-diagonal-stripes {
+  background-image: repeating-linear-gradient(
+    45deg,
+    var(--stripe-ink) 0px,
+    var(--stripe-ink) 3px,
+    transparent 3px,
+    transparent 10.5px
+  );
+}
+
+/* Architectural hairline utilities */
+.border-grid {
+  border-color: var(--grid-line);
+}
+
+/* Accessible crisp focus ring */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 1.5px solid var(--ink-secondary);
+  outline-offset: 2px;
+}
+
+/* Interactive letter selection protection during drag */
+.letter-draggable {
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+/* Container-proportional hero canvas on tablet & desktop */
+@media (min-width: 768px) {
+  .hero-typographic-canvas {
+    container-type: size;
+  }
+
+  .hero-letter-size {
+    font-size: clamp(5.5rem, min(22.5cqw, 46cqh), 23rem);
+  }
+}
+
+/* Lightweight pre-tiled paper-grain overlay (rasterized once, zero per-frame filter cost) */
+.paper-grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 180px 180px;
+}
+
+:root[data-mode="dark"] .paper-grain-overlay {
+  filter: invert(1);
+  opacity: 0.028;
+}
+
+/* Respect reduced motion preferences strictly */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero-letter-init {
+    opacity: 1 !important;
+  }
+}

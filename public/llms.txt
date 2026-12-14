@@ -1,0 +1,24 @@
+# Aron Roni
+
+> Official personal portfolio and digital exhibition of Aron Roni.
+
+## About
+Aron Roni is a technology enthusiast interested in data, analysis, and meaningful insights. His technical interests include C++, Python, problem-solving, and exploring how artificial intelligence can support practical digital solutions.
+
+## Canonical URL
+- https://aronroni.vercel.app/
+
+## Public Pages
+- Home: https://aronroni.vercel.app/
+- Profile: https://aronroni.vercel.app/profile
+- Technical Interests & Skills: https://aronroni.vercel.app/skills
+- Approach & Vision: https://aronroni.vercel.app/approach
+- Works Archive: https://aronroni.vercel.app/works
+- Journal: https://aronroni.vercel.app/journal
+- Contact: https://aronroni.vercel.app/contact
+- Privacy & Telemetry Policy: https://aronroni.vercel.app/privacy
+
+## Public Profiles
+- GitHub: https://github.com/aronroni
+- LinkedIn: https://linkedin.com/in/aronroni
+- Email: mailto:hello@aronroni.com
